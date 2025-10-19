@@ -1,0 +1,3 @@
+# Copy this file to terraform.tfvars and customize
+host          = "10.0.10.55"
+external_port = 8080
